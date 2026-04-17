@@ -1,5 +1,0 @@
-<RCC>
-    <qresource prefix="/plugins/ejemplo_plugin" >
-        <file>icon.png</file>
-    </qresource>
-</RCC>
